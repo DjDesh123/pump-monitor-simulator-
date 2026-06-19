@@ -15,18 +15,24 @@ int main() {
     pump.isRunning = true;
     pump.runningHours = 10;
 
-
     // time right now
     auto old = steady_clock::now();
+    int dur = 0;
+    do {
 
-    if (pump.isRunning) {
-        std::cout << "Pump is running." << std::endl;
-    }
-    else {
-        std::cout << "Pump is not running." << std::endl;
-    }
-    //current time munus old time which gives the differences
-    auto dur = steady_clock::now() - old;
+        if (pump.isRunning) {
+            std::cout << "Pump is running." << std::endl;
+        }
+        else {
+            std::cout << "Pump is not running." << std::endl;
+        }
+
+        //current time munus old time which gives the differences
+        auto dur = steady_clock::now() - old;
+        dur = duration_cast<microseconds>(dur);
+
+    }while(dur <=10);
+
 
 
     return 0;
