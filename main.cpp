@@ -45,6 +45,3 @@ void loop() {
         }
     }
 }
-
-// need to make a setup function that creates all my objects
-//then create another function called loop where it will loop contirnously causing the isrunning of the pump to switch between true and false
