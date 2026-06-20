@@ -8,9 +8,18 @@ class Pump {
         bool isRunning;
 };
 
+//preprocessor
+void loop();
+
 using namespace std::chrono;
 
 int main() {
+    loop();
+    return 0;
+
+}
+
+void loop() {
     Pump pump;
     pump.isRunning = true;
     pump.runningHours = 10;
@@ -35,10 +44,6 @@ int main() {
             pump.isRunning = false;
         }
     }
-
-
-
-    return 0;
 }
 
 // need to make a setup function that creates all my objects
